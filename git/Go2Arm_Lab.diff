@@ -1,0 +1,37 @@
+--- git status ---
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   source/Go2Arm_Lab/Go2Arm_Lab/tasks/manager_based/go2arm_lab/config/flat_env_cfg.py
+
+no changes added to commit (use "git add" and/or "git commit -a") 
+
+
+--- git diff ---
+diff --git a/source/Go2Arm_Lab/Go2Arm_Lab/tasks/manager_based/go2arm_lab/config/flat_env_cfg.py b/source/Go2Arm_Lab/Go2Arm_Lab/tasks/manager_based/go2arm_lab/config/flat_env_cfg.py
+index 219a92c..8b5b0a5 100644
+--- a/source/Go2Arm_Lab/Go2Arm_Lab/tasks/manager_based/go2arm_lab/config/flat_env_cfg.py
++++ b/source/Go2Arm_Lab/Go2Arm_Lab/tasks/manager_based/go2arm_lab/config/flat_env_cfg.py
+@@ -31,9 +31,9 @@ class Go2ARMFlatEnvCfg(LocomotionVelocityEnvCfg):
+         self.commands.base_velocity.ranges_init.lin_vel_y  = (0.0, 0.0)
+         self.commands.base_velocity.ranges_init.ang_vel_z  = (0.0, 0.0)
+         # final
+-        self.commands.base_velocity.ranges_final.lin_vel_x = (0.0, 0.8)
+-        self.commands.base_velocity.ranges_final.lin_vel_y = (-0.2, 0.2)
+-        self.commands.base_velocity.ranges_final.ang_vel_z = (-0.2, 0.2)
++        self.commands.base_velocity.ranges_final.lin_vel_x = (0.0, 1.0)
++        self.commands.base_velocity.ranges_final.lin_vel_y = (-0.5, 0.5)
++        self.commands.base_velocity.ranges_final.ang_vel_z = (-0.5, 0.5)
+   
+         # position command 
+         self.commands.ee_pose.curriculum_coeff = 3000
+@@ -105,4 +105,4 @@ class Go2ARMFlatEnvCfg_PLAY(Go2ARMFlatEnvCfg):
+         self.commands.ee_pose.resampling_time_range = (4.0,4.0)
+         self.commands.ee_pose.ranges_final.pos_x = (0.45, 0.6)
+         self.commands.ee_pose.ranges_final.pos_y = (-0.25, 0.25)
+-        self.commands.ee_pose.ranges_final.pos_z = (0.2, 0.5)
+\ No newline at end of file
++        self.commands.ee_pose.ranges_final.pos_z = (0.2, 0.5)
